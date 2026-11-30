@@ -15,10 +15,10 @@ This Streamlit app demonstrates the use of LLMs, specifically using the Google P
 * API-driven financial data access.
 * Dedicated Python REPL for accurate calculations.
 
-[Try the demo here!](https://ai-eqty-rsrch-anlyst.streamlit.app/)
+> **Status:** built in April 2024 on the Google PaLM API, which Google has since retired. The hosted demo is offline. To run the app today, swap the LLM in `app.py` for a current model, such as Gemini through LlamaIndex.
 
 ## Tools and Technologies Used:
-- **LLM**: Google PaLM API
+- **LLM**: Google PaLM API (retired by Google)
 - **LLM Orchestration Framework**: LlamaIndex
 - **Embedding Model**: Hugging Face bge-small-en
 - **Vector Store**: Llamaindex's in-memory SimpleVectorStore
